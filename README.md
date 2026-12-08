@@ -1,9 +1,6 @@
 # Optimization_of_Railcar_Assignment_Problem
 Research code and benchmark data for the Railcar Assignment Problem (RAP) in flat yards, including the MIP model, Adaptive Zone-DDQN, and Anderson Yard case-study instances.
 
-
-# Optimization of the Railcar Assignment Problem
-
 This repository contains research code for solving the Railcar Assignment Problem (RAP) in flat switching yards. Starting from a given yard layout, the objective is to minimize the number of switching moves needed to consolidate all railcars for each destination onto one track. A move transfers a contiguous block of cars from the switch end of a source track to the switch end of a receiving track, preserving car order and respecting track capacity.
 
 The repository provides a mixed-integer programming (MIP) model, a heuristic for estimating its planning horizon, Double Deep Q-Network (DDQN) experiment notebooks, and inputs for an Anderson Yard–inspired sensitivity analysis.
