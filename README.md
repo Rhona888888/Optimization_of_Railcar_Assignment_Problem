@@ -42,8 +42,8 @@ An initial layout is a list of tracks. Each track lists integer destination labe
 
 ```python
 initial_state = [
-    [2, 1, 1],  # Track 0, destination 2 is at the switch end
-    [1, 2],     # Track 1
+    [2, 1, 1],  # Track 0, car with destination 2 is at the switch end;
+    [1, 2],     # Track 1, contains cars with destinations 1 and 2;
     [],         # Track 2 is empty
 ]
 H = 4
