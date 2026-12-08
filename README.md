@@ -3,18 +3,18 @@ Research code and benchmark data for the Railcar Assignment Problem (RAP) in fla
 
 This repository contains research code for solving the Railcar Assignment Problem (RAP) in flat switching yards. Starting from a given yard layout, the objective is to minimize the number of switching moves needed to consolidate all railcars for each destination onto one track. A move transfers a contiguous block of cars from the switch end of a source track to the switch end of a receiving track, preserving car order and respecting track capacity.
 
-The repository provides a mixed-integer programming (MIP) model, a heuristic for estimating its planning horizon, Double Deep Q-Network (DDQN) experiment notebooks, and inputs for an Anderson Yard–inspired sensitivity analysis.
+The repository provides a mixed-integer programming (MIP) model, a heuristic for estimating its planning horizon, Adaptive Zone-based Double Deep Q-Network (Adaptive Zone-DDQN) experiment notebooks, and inputs for an Anderson Yard–inspired sensitivity analysis.
 
 ## Repository contents
 
 | File | Purpose |
 | --- | --- |
 | `Adaptive Zone-DDQN__Small case.ipynb` | Trains DDQN on the entire small yard and generates a switching sequence with the trained policy. |
-| `Adaptive Zone-DDQN__Medium case.ipynb` | Runs the medium-yard workflow with preprocessing merging, yard-zone decomposition, DDQN training and policy execution within zones, and final merging. |
+| `Adaptive Zone-DDQN__Medium case.ipynb` | Runs the medium-yard workflow with preprocessing merging, yard-zone decomposition, Adaptive DDQN training and policy execution within zones, and final merging. |
 | `Adaptive Zone-DDQN__Large case.ipynb` | Runs the corresponding large-yard workflow with the settings in its notebook. |
 | `Find T for RAP.ipynb` | Constructs a switching sequence and reports its move count as a candidate MIP planning horizon. |
 | `MIP model for RAP.ipynb` | Builds and solves the horizon-indexed RAP model in Gurobi. It can print the switching trajectory when an incumbent is available. |
-| `Case Study.ipynb` | Runs the Zone-DDQN workflow on synthetic Anderson Yard–inspired layouts. |
+| `Case Study.ipynb` | Runs the Adaptive Zone-DDQN workflow on the Anderson Yard–inspired layouts. |
 | `anderson_yard_cases.py` | Provides the `ANDERSON_CASES` dictionary containing initial layouts indexed by occupancy percentage. |
 
 ## Setup
