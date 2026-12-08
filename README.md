@@ -1,6 +1,10 @@
 # Optimization_of_Railcar_Assignment_Problem
 Research code and benchmark data for the Railcar Assignment Problem (RAP) in flat yards, including the MIP model, Adaptive Zone-DDQN, and Anderson Yard case-study instances.
 
+## License
+
+See [LICENSE](LICENSE) for the repository's MIT License.
+
 This repository contains research code for solving the Railcar Assignment Problem (RAP) in flat switching yards. Starting from a given yard layout, the objective is to minimize the number of switching moves needed to consolidate all railcars for each destination onto one track. A move transfers a contiguous block of cars from the switch end of a source track to the switch end of a receiving track, preserving car order and respecting track capacity.
 
 The repository provides a mixed-integer programming (MIP) model, a heuristic for estimating its planning horizon, Adaptive Zone-based Double Deep Q-Network (Adaptive Zone-DDQN) experiment notebooks, and inputs for an Anderson Yard–inspired sensitivity analysis.
@@ -86,11 +90,3 @@ from anderson_yard_cases import ANDERSON_CASES
 H = 40
 initial_state = [track.copy() for track in ANDERSON_CASES[20]]
 ```
-
-## Reproducibility and reporting
-
-This snapshot contains the notebooks, embedded layouts, and case-study input module. Reproduction is notebook-based. A standalone per-instance results dataset and a script that regenerates the manuscript tables are not included in this snapshot. Record the input layout, track capacity, seed, training or solver settings, outcome, switching count, and elapsed time for each run. For MIP comparisons, retain the solver log and distinguish feasible incumbents from certified optima.
-
-## License
-
-See [LICENSE](LICENSE) for the repository's MIT License.
