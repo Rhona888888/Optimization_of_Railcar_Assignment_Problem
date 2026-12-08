@@ -38,7 +38,7 @@ python -m pip install gurobipy
 
 ## Input format
 
-An initial layout is a list of tracks. Each track lists integer destination labels from the **switch end on the left** to the **dead end on the right**. Use an empty list for an empty track and positive integers for destination labels.
+An initial layout is a list of tracks. Each track lists integer destination labels from the **switch end on the left** to the **dead end on the right**. Use an empty list for an empty track and positive integers for destination labels. An example is listed as below:
 
 ```python
 initial_state = [
@@ -51,7 +51,7 @@ H = 4
 
 Every track must fit within capacity `H`. The total car count for each destination must also be at most `H` so that those cars can fit on a single track in a terminal layout. Given `K` tracks with common capacity `H` and `N` cars, initial occupancy is `N / (K * H)`.
 
-## Run a DDQN or Zone-DDQN experiment
+## Run the Adaptive Zone-DDQN experiment
 
 1. Open the notebook for the desired yard scale.
 2. Near the bottom of the notebook, select the intended `initial_state` block and confirm the track capacity. The supplied small, medium, and large drivers use capacities of 30, 40, and 60 cars per track, respectively.
